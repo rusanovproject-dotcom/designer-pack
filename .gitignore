@@ -1,0 +1,29 @@
+# Секреты — НИКОГДА не коммить
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS / редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Временные артефакты генерации
+/tmp/
+*.tmp
+generated-*.png
+gen-*.png
